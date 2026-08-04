@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a workflow, packaging, or template problem using redacted information.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: checkboxes
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed personal, confidential, and authentication data from this report.
+          required: true
+  - type: dropdown
+    attributes:
+      label: Affected area
+      options:
+        - Skill workflow
+        - Evidence handling
+        - Resume writing
+        - Template layout
+        - DOCX/PDF verification
+        - Packaging or installation
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include a minimal redacted reproduction and the expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Environment
+      description: Codex surface, operating system, renderer, and template name when relevant.

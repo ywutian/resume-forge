@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Forge"
+  short_description: "Forge evidence-backed, job-tailored resumes"
+  default_prompt: "Use $resume-forge to tailor my technical resume for this role and produce verified DOCX/PDF artifacts."

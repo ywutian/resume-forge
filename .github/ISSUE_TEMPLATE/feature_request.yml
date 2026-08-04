@@ -1,0 +1,22 @@
+name: Feature request
+description: Propose a reusable workflow, writing, or layout improvement.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    attributes:
+      label: Use case
+      description: What resume task or application channel should this improve?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed behavior
+      description: Describe the desired workflow or output without including private candidate data.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Accuracy and ATS considerations
+      description: Explain any claim-safety, reading-order, or parsing tradeoffs.
